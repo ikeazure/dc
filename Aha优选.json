@@ -1,312 +1,312 @@
 {
-    "spider": "https://gitee.com/ikeazure/dc/raw/master/aha.jpg",
+    "spider": "https://gitee.com/ikeazure/dc/raw/master/aha.jpg;md5;7b5c8d54fedf38d8b53a94ea7de5711b",
     "sites": [
         {
             "key": "nangua",
             "name": "💝分享南瓜",
             "type": 3,
-            "api": "com.repopulse.spider.JarEntry",
+            "api": "csp_JarEntry",
             "ext": "g1:6FEdbY/FHWLOCcMpRnH+xzK/Fb5b/Q1W7jgpNlFg2/8HNU+h8s6YEbOJxo0BdQe75moV/CYATnvXnVQuscoR3WYhxxV2rURtEmGlgzMT9NlMVjM1ukOngHC4Lie/bLJb0YGPI+ojfzcVdaF213tWsgbMdfrZiZrasG723KR/eQOolZoKIDX5mN1NBIjKOYTeSJHq9L+95NBeOE9OR7C34VyfYcRvzR/3hlvF2kZ62Y8y9bwgDYEDYFEamkz0t1DZIB7TiOdAO/0TNUss6bO7cY3ofuI+8dguza2yM3zt4K2FgGKwUCsYrq9OrtlUD9T3GvhQBdKiSQQnC4TTqG8cTjOL9W0IDwK7RZ88kqGU70HZfR9dEJG8Lv6K2K3l0UynsBuGO01+A/YqBWjJUi44C2wndMl6nUbSbmWh0Eg7IvGf3C8E279jjCyafv1F+avADwPxdg6PX18DuMesqblE1ewSNtRsrOko1OsN0BjJG4a3tWYUrImvTC8PEA1iUCdSh2fpJeSV/jZqr9OsYlaWPLsQeKrucc9ugSd8hIbdsKZekQ4B0lCtvBCu6utxm/+e7pwO7vhWbi7zmVGzSdj4pH3yF/Q3+05tKVOK8QQNlbv7lddo6VB56xbCRkfJhlxMHoodbmGWfUrL72YE1n5Ajzwm6bXapDyqju1WnwV/g5BPa4zsr0tvehUWMQro0BxO7tZO6KEjNfsky2Sxc4hEww=="
         },
         {
             "key": "热播影视",
             "name": "热播｜APP",
             "type": 3,
-            "api": "com.repopulse.spider.JarEntry",
+            "api": "csp_JarEntry",
             "ext": "g1:Tqi1NUcipSDM4jodm9Ca+BD3N5h4kUhfdIDRRZ41It0Lpe5+IysUyCiIW6FgPNN94nOkAPdol7gccy8eF4E0amIapjwuBOxoLmGCkjs0N+0wgJuYi5QS+sit4PsRi7OuSjoUdEolQdTCbLflyaYJxDtwQBuUpeKOWi/l+Wr0eCpJudRtknBrO9xlkmzL1bHkN5h6Jomhe18dMncD/MdSarIBp0iZtlijWBktq0x9i7Jg/MebSWkvQrdS+IwYVrUIgkeH84mAZdwpx4KGWLsJZ0iP/PRZ1M1p3eMocZzmAHHxkAL3LvHd0bXWaNhPuiwS68tOgRyUlBqVrxChLPYkYhIwOC3nG1uevhvK0i8ArM9/DJ6e+40gVFoXFEYJvsbZ1Ag2tZlMTRPQIjviQXg52h+S6Sf+GjY/EW/CjVFQND0Ax1b+q2ckSFLFpc1CvUEQPYWyfzqAZd5B4YxFGxGBm+4utE9D24tsBj0jBEYh6CvjfBO2iQTZ2LQ1RzW+xF6rDnKka5kwn7Wh8F+b6vtFZonOj4gg5Fy18Jfr0f7XpfzWSgNo/tK/a/c8Z7HVE9GX5s+9Xzr4zecmtngT+WCI2/v7tRUbXWkrjJPcY4jlR4baKVRMqNFttcnKNiLXZb5z4tcrCiS2D78TZ2fwHFHwB1rAKpEenIDW/DfwF39Lf0lsEzf8TaIr8rfxUDc="
         },
         {
             "key": "再来",
             "name": "✌️┃再来┃APP",
             "type": 3,
-            "api": "com.repopulse.spider.AppEntry",
+            "api": "csp_AppEntry",
             "ext": "g1:a8JCweVsMrS51yzVsqsHYcWnnnxQmqnltW+2qih/6E6hJ+5KXLPOPvHDsASB2y5LNGpp5Io+exTYdwMIIDngMtO8O186rLYHcbXgmewEOYDpZAGgmH6956TPl+YtpRYp/9SObNT+Y9ovx/6TsloTvMPJPvlfNVJy9+EWs7ax1r+/yhUiXPMxEWe2Oh91sE01i8f9NTW4bZhaP5/kmqHrRCXr/z+RT9CXNtAbFj7D8tvRg6E3vfiuVLHomSbFDSiGDlNlHizKpvOKb/CGgLGzxZA33/GwevsJu5AWe6nLgWYzdPVfd1WnyRORCmtqAGHDNSNNdkSgTS0cYDdtjWRjMHBunmZBVtwMHZrD+V4OVvhcwtm3O42qdVHabcFm4mA9FQH0e9m5qwIJCWZvPaBvCPSILQ+wi5qSVuyDvLYbLkMc1Sv0ofxwwt+/Ml3ezLnBVfMCXby91tF3W11H6BLKK4+YE4odvIzcqda8/D9SPBYfymbABw9+Ev3s2jvQXgqZGyBXJG9HaTrAhCgnuVWAgq+7c5ofqA3+sxZnAJ/oBLuyrGYweHqG5iJzekDxAqxDTorkpWFFsn2SZzGRrRv9Uvvm2BiFojzYwr26jMjCtTw/L9h1/xtZCldAaBN19X6QD+xKMiD0v+SiRKdJ+kZ9vZMN8/jGlBacZkfk4J3WMeS7fQQm4GNv+uZQEX95zMiJDdDmA1FiEeQulAR6xmzN+vHsJWI/KJD+zD/UFRNdd4BRfMr6PXQOZFhad0HOY8ozkpD87ia30ij6RPxjl985m+y54WpLplVTzrjTaUDUOw7dcm7tJ9j7s10PYm/Rg3NvSPBCo+W7adappgzHCis1u9xgpGbpiVPhAbZL/ANXJYNpKlDld9YgX2Qkc8hQjMPK8bLnnGxKga0mZrmGA/k="
         },
         {
             "key": "行动",
             "name": "😌┃行动┃APP",
             "type": 3,
-            "api": "com.repopulse.spider.AppEntry",
+            "api": "csp_AppEntry",
             "ext": "g1:p5btDnFcsyG57PwrR7gfT82/+4CPQHCzGs/IGNOK9HRe+sd3ezhsMNdKU4utCHDW+0baoP9zK1USlHl+3+zTKlkCTdEAvdwtr+3TJjGXTr3N6z+eRVDWOaLAbTfeNANjXr3zB7SR8VvjrING9MPblDjSKpQPp6MYjIDzp4CGvbI0/5yyf+F3yqzQixSLt+XEKWQR+X9zdiX2KAbWe7QhX1k0HuKds/FpNkLEmt+MvtU84Jd5VIS4UFiOoLfqjPCo4J9EUUAwwYNjIzvsg7OwHKKG/PKPcA6wtpiRUYhFo71jhjRWo3dv64//ZJd2EMHRNpDJdwniyK+hMmLFIFhSRg2DRZATH5v0H55GV3MlOUjpzIwW2rJCIIVD7fsm80d99dt7f4BpW/OnwhHAgDkXTA+MVBZPLPvv3Zdq7lrdkbrN1XQw6r32MUqhRbmmjlPb6XkrSaiRR2sWbWY/t0tZ6FStGDbOzxetM+07G+ywflQ2elY/rmY0AZeLFcOpaO6dvUgKtDCxGguhbPlSxnE3wHjL9HxCgDsftWbynde48dvsiwuXUNVmLZEwJow3V/uqviwnz4AFVm8Z0HK4M1ONrkrjHisxRfxfyQNwM92mzJI2HRf7hC/6iqGbXCWEI/OYSWJq4mFbYwHtOKP022Pv5HUAz8uRfGRxi2K6y+3E4tMgoiXfrJ6tkvLWJXgbQqYvVc8ONkQlQD+Udy8gIZHw9yVTL8Um6v26XLvO/brtz91U3UVlmabOSGJadvzWev9VpCsd90DXWSscZq7uctyAcIysWa/S3+ZgxjD7RzkYgJEjFCxwL+We7Ql9kACLHgXn+s8mdixaTVDF+qA="
         },
         {
             "key": "干饭",
             "name": "🍚┃干饭┃APP",
             "type": 3,
-            "api": "com.repopulse.spider.AppEntry",
+            "api": "csp_AppEntry",
             "ext": "g1:L/TecA1kODSV3yOHYMwvf9REc14p6i8lOM4YN/AWZwkWf+OYPS4qY7TZNWjjek8CCY99yFYAstxQWgXvWW7a+Kw0hxMVqjxrCHqRy4n1i9AwJSg3Cuyf+s1r/mWmReAJo1tAvwLYRA/lb3Qk1QXzIMVjuUnR4+eu/RPohrRcae7K7sT1RnVKKUR7B3KKWaT9u8pCjeXFGTgfnDcAMKjHfor6MiHwkRXfajEJ6DFB9h9MGBH37BMcWTWA0eln47N0/uEwUCykQc5wlDaSeF5h5xnkotvGDWLPDT+6HeZmv7GPmRbePplaptbZ7SIrlqS4pRFaeUzSVRPihvP1pl5SPt1cefnHRfO+fhdlTFJq3pUFd4BJnVF/cvcT6ELievbr8ClQpuxdfWh9TmQhgJmFCnPgZgBG8joRtd1gc9sBDY4zra3GILARGGZ/9Wok9gSwqNr2la3O4ysXTcVxEJI1dR3G1Kj/Ej8cyYiHOkZYeNv8epGM0i6bRxqLXMdiDQD4zOJQydvcREQvYP5UaVmHbg0HApaFFueZYSGbPL+ulrMl4yJ7zc33QAGAwYGifed4jJsar+5GmBh7Qmk2ymvTqPYAwmTi+C46InkRAyNlrSKO0kOUT9YPke5Cw6yDYq72h6AelU1Vzm1QsnLb50KUV/GIX2eHScAeTyjZcAA8d+ShvmkckAA2eA4D30vHjgj6aP1e4JrvmRtJgHwewB4VmxWD6M79wx3frSl/F6GMTiGFXhb8VH00bEnFPArYwlknWOcJQ3oCUtdXY3a6EZF4pKyCORdh/+Y1umGPLyGgMqUe17xXfN106Mh50gV4THbsI81OX3xvFeAoG65lhWVD1ww0QRHXhL4PPeAKwRQg/d+TyTA4XsHfgxYtLp/Wn1N3UoCJPhHbkd0GoVmZQlG9"
         },
         {
             "key": "瓜子影视",
             "name": "🍉┃瓜子┃影视",
             "type": 3,
-            "api": "com.repopulse.spider.AppEntry",
+            "api": "csp_AppEntry",
             "ext": "g1:eiviNb+baxzJ8Jh+T97KQgO8kmwXmwxrc2OZrBbUqDWK1+vurWRvDIt1R2a80kJdRjvEG6BmMb//93/RiwgdJkxyaD3QBWB1Z0F0xEfxsUqHwv+DqJlbVy7C9V9HUqlXUwXK"
         },
         {
             "key": "量子资源",
             "name": "🥑┃量子┃资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:/8FlFRC2AMIQgJWwztx0Jm7wzEeL9/Ed5hEL50t4eqHt95vAeH045aZ6fqYr1+uwbTwnv1Oaa5ACA2fT/QHVSzk1gF/cQP3TgnMMZQ2qVwcQTxOfzluF580ezAlYurq8ZH3r54V3O7sAJQOpd/BEpDVaJPVdvq6uicyjNJSq+vxcHnbH5ec2MCAIfb5VPMzuIHcxYlx0m8Je4w2hzAP296Ok3WoOlDLEcNhPBxKcfyTV2Yj2lclhnG91PuwfhocdGXsYgrGOdDAkZi4KdCb9Xkfcisy3HPtFfrVpUFgbpVvPb8asB87fB4RTbVdHkQM/OdC4uhQINkN+R6D1Pc2Q32gR+ey/jElocn3UI+u5IFBKfcBuxhgxAnxtcYg8ZgSlmee5UR/jD5oVMtmBSt6z1mHArueQNyNrDwWZaQ/qCc9ROTTJNmi+Z9rj1U58zgGTRVVJBN24eZdQNH6QkqQxRxu/mIBEu+G8cyz3BWOTlpWwyMgXkr0lx03ekHixOT3Y+8Bxu2AFEXa03FZR+RUL84g6e7DMKLhxAB48tJKNCrBTA8UKqYQTU0XX4b4iblq95HPpt8HsbFm3c3USWsKGkUvXNWiEd1uKOUm01aFCXB2pOemPRE1C03jUP/FEC6SfNlnggo/mdrncLEYRHXFXqJxss4Ep/WSkFzu906Xab1UYcXXDqqdZ1KLX"
         },
         {
             "key": "虎牙",
             "name": "🌼虎牙┃采集🌼",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:Ac9pqoxzbheRJ7hxjabzYwrcy1QctXTfSyqXHsk9H7bCDgeWT3VPqgXnF4mfDaefiRTG7j2gZY9X02s1ZfpltQt0DssHz11C4AEzRVp8QhrEqEkpJ17ejpmEasrbbIDFPZHz/QwXr8bOSunXjT5VP17mmDkHCqbWjluFY1+dAYhclQaBY7IM1uF2EwdP6wvf0VftmwEWQq13gnH0icoD7iNG1ff57uayIempctk1ejEoqK83QEFCiQOr+UYZJtoZ/MjDbBjR7DBbJc8ZQTWfIaCPMB6hCfIQLS3aG0MxfCXpWSFdY8w98F8g+JBZFG7uxNt5nWz6x/lY+c8tswr0coMvijxkBDXTVRtAaRw4Jum8YKoAtuir90rf+19CEdNKVKM0jVPPzLJHSfcwrmzu/uBmUpen+HKt/JQjy0cNEVZAzZaUQvg+93l7w7uhUFXoHA6G1Idd6Tj6OG2hgNEID1xH/nZFSuT3ZpsIPYF646yFFEPuMOd9+2PrtgqVu/8FgmSHxDp61qmpJiRotSja1n7kqLBEimWoAioF/VpRQbqQWTLUlxWQZ584YMXZEOV7nlKyeUbA4J+flmgGN5vO74yfgDD3YU/9sNSt85p9itWaX+Qk2Slze/FY0Pvhmt/v2NXkcakRWvLnV/CX/D/t5KrLamx0kbBfUPCXjdWhmqQdhZGqrwbMiMhrka0ELdyTaSd99spdq4SBOE/FdPUy8vilHucAqxLTXn2+UzaTa/ZDeVzdI5G5O+fUrWW8BaV+xFkw/KMv6KsYoHS6FIE8ZMtWYGxMkAP4QZIE4nL6S/uMAyv0sKfk3+w="
         },
         {
             "key": "feifan",
             "name": "🍀┃非凡┃资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:HFMms6f5fQQpK1jcjfDx1pHsC0pe13CKdPyFOlyq3smhSF3PBd2F/DwimqpDYe+u3CV0PO2cMVwIa/bE745LYmhbUr/DqSxzUDOzYBRHO7Ur7/quFseOnq0C/LRdT0SDp84hjaupY19KulMunItZxUaYUQYg1kuua80L69fitsFC5fkTn4bcOulOSf5aCSc97R/rRp2/EBLrXczye+ZOXXI1nlwXGBJFOrI4D5AyqXS5PTniX3kVnCm/rXMj4tDX/eQVo+HbNvV3eA3sJ2KJx3sLB+agIm0tzmZBuuR2Qe2aMvwfapRkDX6rAJAXp5JHvEX3kaMFhEjzikB4i8lL5fjD41CZGKwYwffaJh7ijvHdA1rFJ9D04096N7ThftIgUn1DV2NZyTa0w2zAcQjI5RjL0j6lKz6rTJGOGJ/f0GOVz6xtTlQ6AeXd3H1Zjfnl3x8/Z2+MIOKzYAvFraTHzIxSessSd9b6Q4ZKIY1tGx+tBSjYe6CFsrFu8oDxGBp2f4IKRtUzaIiw7/OG9UzPGpcbAfsBaarDvZWeWyaU/hLtD7hPEZH34D4InhJWjNSdAZnvHvcic8/ACgDgbT5PrKMnMhIhNJAdqmfMRo91w9nhzeoepXHEJWBHN6TZ8gxNPYZ7eGqHWlqljeCUKRyvbGA="
         },
         {
             "key": "虎牙资源",
             "name": "🐯虎口拔牙",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:1UgvL+j8i28i2jOGfxmT4LP1CVIodNzGUTyiSkhC9sOVSPalvPacpqaEF8+gmqsKczdjtiplmYLjpLOb4KUbJzKjPswe2pCRmzPvlMY0Ev8mhhSshXKWqgOO32c3xdVhyhc9RX15+hZkJzqXkyzvyP+BlHv7LrnfPgPNwYhPMsMl8k3HYRQT0TG/GXnP7NCR3yyOFjReT/rvHWZncYyqP5Pw+UMYvArU6uPOOXZt9yHvNwebI2wHDLfOI8hBIaXj2pDpHr22M5D5SDIBI5LelxUwLQofe4XPyWmcBuzdetTxj56Po1DCugjJ5l4jVOsuozKMQkYFqlhpLs2AjxEkiEmTZ5mmNQKQbLdVIu9Xy/2cK1qJHxhAIOwO9QMN4Qr3k/13bqrGzsa0uk7L5xhyFINkYgfMbx2UUQCy3kGZSVT8scxNsJWAkJDxAsIzZGllVtadNEqfbiLlzl9NYNPxpm4/GtduDSMs1OHv/xUuMUmWpz5GeiYDCiKesr+FHWTiSPwCmm11jLWHAjgQ9TYyF/QC8m9n9rH9Stn4EZSwv3jcUGc8+090vGcdUt29ynaa4qC8Pwx+Cs8ACmf2+BR1orIqBhCcms+Pih4RvSG4jM/Qo8nFtP9VNO8SSf/mojYeM7QyOLIpEwF7WOiycX+PmD/sWr/KUMeKVKYzxkdad8xja4vfxdNbRoy4HuOyxnFDTO2b6FbcxwpCO4HfUDVmuwAW2AN+RGfm"
         },
         {
             "key": "非凡",
             "name": "影视 | 非凡[直连]",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:E1q6c4Abbzc6+r3EEkLN30FDpDBQdZLoLK4XPffDW2eyv7N7dPmOcxMKBL/ahQeh3qBIj5x52jyLwoWw8hALcqZVcvCFuoJy81RFxp/fo5Inhm9zy+0anBIz2sAwaAe21QEa6mGrUePQ5Ad+UZnEq7BVYENrS1/eDTynK0tUhHzLTu3d52aORdJ3oYf6doB1Axv1XLDDC4lPwjhnMCdBwflzH80BIUltkZlOJMGdUwn3OP5oqx1ycJxY3eQDeqwODQxrzVjDuVHKXP5OHt90x2tu/fMGIEzmG5nhaTmBUpd5eeiI/sfTZOhKSce1VqF0MUaQ7SMSnXa5VwFEdQ2FU+vpXri+GgsH2RjUbR16xwo8/CbWpoBMiJROJC5VW/XPWTB2EjonJyVkea4IYXFSgjgOulAw9atjMF+WTIVBB7TpHrFNxpo51HPyEYaJ/gD1vvdEfNW1jFWNKYPM28LjZv2NxxV/lInpPtyMTuqbeJnb14U9KIC+UQ5VHS2Jk1SxJonoPK4/ohRNCap0zUoBF48eUWEidltxlnPLOvMthGnUT+l+lEK1rKR+qV9Qoa09xVC9xQ336RbggK5ieU0jdJ+hJhjWopE3swKF/t8ZNYynsSmSDeVWwRh6DnpUanI+9CUCtgTeN80aV3t6"
         },
         {
             "key": "豪华采集",
             "name": "豪华｜采集",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:07s3d3BmXBFb16nA8mOpAqdv5tXGFTMUumNljO1V+Z/M1GTRGJZmJbIryZT7bwpqUSeA8eSItynPOvqm/11vu5P/uiOYS3oW+qj3zYobkTExVLs4vigTP0qq2noNocNI1en0WzxOgL4GfHhZgE1wFrOaBHBJBvLFxQLtKARRmWlbJSpKkwB5xKCmQ5w2mFcAKbaTsu4/E4GiJ30/IDYreo2Am30YlkWAtUaP54QdakfOk1afbhpf3WrlbcRvbEU9225mVtW3eV7Tb6FAd8utgfHdm4miuPspAzpid3bMO/fmE267i3W9m3S6xeRY8f5Hz+wxJe8kuoAdqHEqH0aWmfNc0FV5FEN98rOPGpV75RuxvE4N6qmRnOpyHMgFDLGluEp4Hs7pybxNVyCThlUxjnhlb84IapIkmbAD8VZTWEDksWIvzB1eIYqa92A18sBPLvP/q09E6vYzStNElMyhe/RMkb7pmF6QRQ+IQxABX2sJyVVmI3v6jxGPD0KmooZYSvtIFcdmhIM3ISWGkPzJCbVOTPT+uizHj8NshEbJTmKPezDiUnwqAL7rEUVvgGnYfWKq9PTkKXnR0nt2QfeTkviCbl/uCRCDuLxBRNOcyHN/ehZPVJb9nsSRSym7g9Z3Vih2qKpzdf5vhaHMNe0qslzCUfkrf5eNRceMtjY7kHNz/eBhFg0VS0KUjuDZdguX"
         },
         {
             "key": "红牛资源",
             "name": "🎥┃红牛┃资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:+UJcEK82GAdytWFPhsOO8z6Gob/mzukrq51nRocoEUcZ7IFqiOyM65j2yPJitBjhZGLSPrFiUD7WZljx7k94GfOH1BV/uaMFLzaoz3cq988t5QoIeTEHCfY2TYCEB5Q1aU5IIqxm+uoqUbwcQcGNzk/gHXwrFXsiBfjpzWBS3YajeXnj3DA1pVdpUoY5tBi5BTJKxjxkDYX2l3mo83rgJoyKhAhYJDBWg6EI+MWrtFyfwXTxJQK4x8K/cXmMMQ1CxOjfzVPns8KIjr2levrPNpDCmOFHPyg0tNYQkTJuIcnDt7I3qVT3so5TuBs/qiGoSG9QzNtH2PibeJ5l4f3fWmVlb+4vtTcWDCLa89QLOfC9E+t5tfuQyyHFCPpVG3/3xblnPi8bPoHtaMfglN0wQVDDchc8kqi80S1FZnHFlq22ol+cB+nOOFTUxAdoQ1pFXqEa1bVCkPXY/Z8XKfmnMCJ3CA/vJ6vsEJ2X1FYEN422D/6oYlgmAXSn15evReN+nAOgB+uEFLqJqahJoml6sI7NTmD/WMQS6AMzxzSa4xREzEkx3VXCs3DwJyUP1Cb112gi8CJNpTpOPyDRpEw6NrKNFT9g97Yn7Z3SIssxiAw4MTmm3lMoynFXpYsBAV+0WQIdKDEHmyJJHSeXEyZWBkMAV6aY+ClXDqX7fg6K6fwkurtk6ZgRsCgee+1q9Y+VCaXgRqilmGXAcRRCpiMoJuX/M1Rm+gJPkKDlawsJENMMeeqAmsXla4RV"
         },
         {
             "key": "heimuer",
             "name": "虎牙资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:UkoazmtxSrBeohbyMl/eBSBS0TAvkAfIwRC1s14LMKt1EMfbLmGGWTrhzbAdfFdqasX2sZtL12E6CBl8McV3rj+TIf21/h4Vo2i60fwLrBe4gRgddkMOAljbWYWF9aRqE0HMqxk6q0RXplFduWp2opBc8CYcGwhmrIZQEnqlo+Gh4O+0DEM8LM/kGc9ARV8ROClPSYUaqDb05Vx5mzLC+TglE7ubuabcOCbOTPZNAxlsV03GvypdmfzzEygX6LZUddQbO+oHSJObJG8nYCiGYRb4wyw6/zXSyzlIJFqrp6m+jQwMvh2fGtZ7NkWIEO5RWKIj7u4klAb1Fm94+mXRLgmeZVsxl+dyArT2yywh9nIwE0qzHYrU21f3eGVZRwaPfVxi+WjzN/9YrhcgK8Nt3Mgjiqy3F3Kj710ZmmTOTGAzoxIT3HDFBTluSlDEE+NR1Snk23gecbwodxS6d89sISUUkF8TXsqlayfcdDKwrSyI6V1z0MgK3SzLE1tIyiEFLfFvs6DLz5IzuVTwzMD7ZokRTw1iUM87p5xDt7nyDxhT0phsQrOBD77LkrrCqHCTNaasBuMTBFFdkucMJRUqT8isFfsInVScEvsOmjvyRPt303AA945bhNWmEVpFv64sqpGd0q+zU4ihCA5S1orI7Hbjez/DQfTl7YIgEgB/IC+7/WUsQOPjsyD4+zuBhFCGdeODgWNVpQezOWH6dVpTdw+ucyW/HEcjRKC9"
         },
         {
             "key": "360",
             "name": "三六零",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:Y/whUM2M685R/tpHTxVaVuDWzL8e2J2cvNi866fF3fbtXhTlqXYy6aB6wdx+SEg7OA5Wwqcnq45UOBYCZUrrwEABgugwvGGslllndk/29JlDjv3Vk8MrrpkMcskAvjQEQ3kqthPIv9yKJ1g6Z8PMj1IyREiHGAgpBv2YTkQNr7ogihUj9Rx3jPO4xHY5FcI2Bx0735DLY4eC/7aTNfLPIKAhvNKBhQR43ljsz9OzpoCO6lqMkdafp/1MBF0xwfrDD3/kpEwgOWm00EzUvMZD7lF6qkmIXnljpDEN+9ilcwYgFIGYC0SGHw8DNCAB26GJ4Qi3UO2wVzg1zhfN7syOuNltdz7dQuOmAeu50XtFrD6oeVKocEE5n3XR3wQsb6jZD1BnWW5WpSs4VzCo50pUrqhEBvRIneg7xpD/bdikpf7WnY7efZmFPq8XFR4TwkPapSZa+VDRkbw9BGMzvShHwIHcpfNo65YdCGIBzC6Lefwc6YiRRYFFyu6EKEjkAJVlmKxOFnMoZZfEFnkfUCcW3SLVEUx6WSWsFl7LUgpJzrvo4lvnjp6UMF4iOYQTMBwJXiPjcRm4eqSMU/Obr0AVjUitgocEkqnmV5NyXseA0DOZJiF4COXD8P2wn72MxCPvgOpWJcymL/5z8IekI8EfuPaCO60PTq0B6dI="
         },
         {
             "key": "魔都资源",
             "name": "魔都｜采集",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:kkT3XRVJln3q9thzXu0F7kt5sE1SlIzCjIJldKxXO99kaE4UJlTadasglw0GCtg0G6wol9Nchhherez+ajG84YVNaktLAuz7KO5howsAsuQHt2BqxVvyGHKghJPvdIvUdvXvATICsQnJbyOqdq/g1QJwgYGHi8VfjWaTTVcdHcD5kLAZqcUkJ8dGXVqz9cmN0vS8z3lYCkWPxWqpj0Iui6RFoiMX7nsprvahrKFB3+i95z6cNcOq0q3bToE5H/PbAoytlGmGCae68a7Zi2rsYWowVCYYGLHLm0eTK+xAtOlkvSjJBLeStA2/KdeIp+tfXi93JPTFl0KJxonGlj//qVZA8i/Nedkynll0cNGe9vAZCdfTKOsm5o0zejmgaIyoyQrxQxJnOHiJPQCiAFrt2WBGLis4G1vXsVkyKpApxCvIURLwJdZKv4BQrvEUEd4h8v8tS6xjl/9JWoZ2JCfY1DbcmRNyEuOStxrrXYcrDQnbZdgtzWcmZ/TBKL2jHGGeGy2NiPA5R00kZB34EC5QpSq9t4MmnqUvbjmvBLL1GXeHsE2Yj4gkf+T0xmwqNtZKSZ17xMD15vz8hXwB4DgfFfctol4N4kxMGw/WoJRTlfyoMvQeEHo4lIxOKil2debjZmhO7TNBjksmsY4UEEc8N/Z9tllWqAbrcutwPJBSRWfq3JVgy02dHArnHGdZ2LQCPcWpYZdoWn700gVI0tWhOBZoDRQFnaNFNcOvNidI1eCoL9a2PhY="
         },
         {
             "key": "suonizy",
             "name": "索尼资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:9oyl4b+vi15gGISqXjKBtoOHY4gv5JD57kVXCkhR9xPyD341RdwQdzB6ZW5OPV+F+rzkHzeonh6HTJ2eWsOobLxvD6DV5LxAl3qKggGcCR/sVIxQvdWYs5ZvsLb1kLnySEjKm4cKUfOOFw+NvZrMwWJf2AQ2Her+VBnZ+SYBlAIXXlTd/aH+Cii9skrMIZvi1ZBVQocWz6GiNRk8R+9xwvz7CoRCdvuziaxh2XQy7x1/W9CWOPemuXsjVzsZQyCO4vJXpVAozxt9kcTZyjxP4ljWyEo0wQvCxReyg9RSG3Ha1CzNUTEoVt6rzsKnTWpLnD9VbEJ6mqaDbwjh7VhWt7jdvPOX6ZBvVw+rMc0phRpQ+dqJ+/YdSOIFaEtPQsK8PJS5bhTw0hiE0X/bGiFCK0FhK9zjg8pmoKOipUccnUDqHupv9PdeeuQPBE7RDxAoo95ZHQt2OcwUnXojBTS5agRgFDE0l1rqGfqKJOTXr+NRBqT0+lkoGaLb8SweTvPJ75btGKIfcgIsFPQ/70Q82D+YWbfj21s9luP6gJB+zGvNOXJHZy6vaEfb+mlEahFuIxyUyY/qmTTweqZbaA9tJicYqK3ExLxPowbBqnDWmqGOjpRsv2MqHfxbMhO7FJEOUEzP4o/2jB9/Q5xA81r52l1A0iFEiTYtwZLz5Wilzi4VJuPzII6bCGidZRotTpqAruxB60dACrVIt/ZHEBiyuCvr38GtYMk+fV9U+Ia8xZMysXfNKPtwNK1sADGR"
         },
         {
             "key": "奶酪",
             "name": "🧀奶酪┃秒播",
             "type": 3,
-            "api": "com.repopulse.spider.JarEntry",
+            "api": "csp_JarEntry",
             "ext": "g1:DGhH1penk9LL5PgOfAB/x5neZScjgm56je7C5Qr+GpT2j04BmlYAUjTkYDrRIRF4aJ0Fl4ci8z6c9IBXfqReXlvYfddRaZwETYIP0Edy2/BWeHMJVvLIPJ1H9bwxSZJZKGtEgNsXvzPVqTeegigl6njH+G39hKeLmEJeuVn21ZCThHIillF8KgZqdC8ze+j/7Rw/CuQPhwcizfVzSIETj+eFEpoNh4HLn/0x+WJlP2TTjxe+7DgI4Pix1vZxM23ySsGHb/m6mnuVOckj3Pj27u22BHPUB4vR2FgApiC9BjsV2A1fbLJS+HNbuqRD3xgpDo+GGCT8kSEjjC+aHeNVifp2HcuBOqSSYeiaKFdAq/H0vi8yTJpsPkEI1tQiSoA8+jUYHbA5azf5nCg53ClAlw4sdICjO2lT0ynBlr+HpDEKnYY3YbUAaMKo/XZiK9tEmrSDsEqaJKARnTGCtwZA5iehLMgi4U5XlAcoX+poOBamgqb0cJ1lvnK218sn1XmhQg9HDPwVFWwDC7YdEzOvLpg958iQm1S3dEcf4FgPaRg+H7VmvSxr+tgk8rB/OJicGbekwaVuxS/lIxmP0o8dzVTo+Xb5+ykjpGuXuW+mqj+GVmIcyP2CqzYIcXm831n5C4Y9CnDFjU9YBA7KJsWIf+pdXJ02X/7HqD3KdHC5FMql9mcLdr7zRUfatsMssiy9ARzYoXK7wsdvLeNBrN2q97hGn8jmVJSMrkRStpvDUulOV67P/EfYY2lbv7ryc4FNOaecd4ALULvEuKlGJKx3RcOitWWQFLdFYQo9ynlo1w3dJHTb59eE/Cfnz9ulBs8zEWo1xh30duNx8hRO/q6VkXI68nNWnkoCEHaeDHjyBYGpaSSuZCw8Q3c="
         },
         {
             "key": "魔都资源_3",
             "name": "🌼魔都┃影视🌼",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:wkaOTZrekbyRSIMDVKWRjU1rsG3BcNTj3a/8sAD2emP2kJvUYN1Ch+JWSZz3sKnTDYmDdUKJi7QuRxa/9hP0N1CoQJSUznoQaa9zRqcqH0M00FXTlylvsD5l6jbpv5BQbjE3rmR29M//oSfFmLXVaUj5EwlbjiXBL56JQFCMCPB1Bw6movk4mk5PymdUZrZdp5vWbUjjqcXnrHAQJVbDHbF6iT2h1MaJsXpDJoReSQ6QWcpQqk30Ov4BL1G5xzD6THbFAHvGug3qHPvdL6uMeZl43N+Tyh9fTBlHOpVIkhVM/sX2KlOJEZ8CgLB4xxrLF3HfdQFhlIhXiE7MGequEGlF4tDV2VhZesxXTc9xNHXhRY6UfDZpvHSg8hLJly77isdPz/ixmMzMb2LP6y2ETW4O10NqbeeRnSADf4joKnmyAVnVWeyInYkE/t/EVBOUD5GLgEzNnPZJ0SSKDdWLbSaDjc/VLBvz7Ci0zvbeZXKSW6s3HTEOU/nabakkiCDkNaiG+6H42Hc6BnVW3Dmklr7XpVi5TLZQzKfTP6tgusjLphnpbW/UofDA0ea8Ca0hcg01e9Q+1osnKC23lc/yT1vNXiVTjRuntzUVPDHAdAtPGYEcPOpwi8qH8vbhXpqo+F0vBWMgbN4D/moVoUkNR+r0KnIqZt4MDt6FkPcJCIjNQ4wdRcAMoQ6iSPWnG3sQFRSg50MRcabXzRMyEx7I1ANhUeaM5bmPEg=="
         },
         {
             "key": "最大采集",
             "name": "最大｜采集",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:oedMu0N6RSsIIKXD3ZMvFMvVezJGIvgY6+Sy9gmWwRBkMAxjINQ6XbxW1PKCxXx5Z6nfF9ZFy1G66gfiz1/6Q073o/0auoN4w+mvFRBBn7Se/ugs6UNZ8njbaml4Av0k/8Ycu6hDDDHbM9lzfARgfsD1fFz00+Qyng3kAWn9AvYa84X2250TjyGBZaWZJmVMCFSzB45xdKL6Wleyh7mt+GDUI3IAskgdcBktoWTDH4RZZVXnT+EM/vGIyFM+D0uhX+lE9TkNoMCpfYFgGl5gH9UfBHfGq7ZHKp8A7h2DEi6pur/2PT2dKUZQiHvtb3AbNY8oWrvQMBwTyMh+P7x7AW3kpdGvq4SX8ARieO+mQJMrbvSji0LCOYdyCuzGFB9BpJjZLJ+s4B4HfbKCLj64sJ9UF5khDMQaqfrm8Yqpp1Sns6SUM1FEWmkNiSnt1jkirFrJPxw0re7YP994Qyke/mcxqCIj8qaIEMHWWaPY+JRNO0cdkdStDjr2n4MkyH+W/z9R9dptX3NB99KxGImO7Aa3QeoL1W0axY80GHNiCTL+F64TT/XGj0z9slZxlT4Zw5+NSYdK+yW0RhOGc0EwMW297OEfKNhtmer/NQT7/Bv7riTGOT5JnRAhR/rrXloh+zO9Mr/Ek/mo15A6vdskI1YDj4aANFnKMbFKRMkktCVnVh0C"
         },
         {
             "key": "光速资源",
             "name": "光速｜采集",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:UtaLEdHuThJHQYI8nExxtbtsQmndhnBzHUnM7oLl7m1TaDxq3NRvly6IDCMzzgbBGyQurfjIwctotI2D9iOts29U9qUdWY0r5HT5OGukNonZn7dktyAORoKGNLGY/cbkjp8O+UxE2kIX0F1MbeZtz6WnLVCVY+wIOfvuEGZY78CpvKjuulkgvrWeP5UV7a4rLO27fvS9cqwiKs98u4wdmPqtbiPEd34tgnAGzME1/ypj8OBk9BxY90nDwdJGQt95MsKo8VJv+STLUI0g6qcRKVlmAZnSzzyS/yO1aEs00UAeZ2i8iQGDVrOD82x/SPoRylDMvlfpEfjKzssxFYQNNi8Zqbs5ZCtqOShOH6v8CeIM5yY0kjo4a3EYBqBROY8PDJVhB6AGetSSZWTCwloVpEkbSh8TxmHwi6F8PSndrXm3Nv7nnc/XfO2PfU1NYIqh1TGEhdMT3EOcfpPu5zkg/ww/PrdHa6croH6NUt4v2uXrIMrR/8fKI/BMHqcvb3xl9U8ataUIFBv65KogN21sqMAXikTnDYC15mKbnkyFHn9stZz5QHW2akUfKSC85sSc+Nz5p9071gHzG/lugzSjN9GlFnPt4H0tPE8uyDNTfjuv1byuYMrbcb8xEASR3UuMpConxmZAEL9lAtUo9HyWPJ1t3oMi6fuXR8iCMYrz8FnaJXk3/BPA763i7h2c7ncHZyP2BQbStT7N64w8evfJnSzGGsHfFRbbmmviHrnImW4q0ZXr"
         },
         {
             "key": "创享",
             "name": "创享 | 采集",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:nSsFgNafZ1rUCheZLfsc20T1u71ggkprFI0IezszKgD+5C/HBdbHa02wnG7iSk/QxJhflDRW5JR4cMArZlZyksX/fkuxNUrTRG4TjvhSHhI07Xtp+gLjfNNgtX/R6Sh6U4XubQdarCnjNIbwMCLgmZqyIxI0rHPvWWXe2sJSuSNNRJJ4x24RjHzlqiTe0P/z4P3q9ep3FlugmqzGAYlqxoAeUyoj8cdzSUayFysf5GC5JJIjJx0Cd0wJ6UlHKk+qmbZKihS9r6TsilVl14eAdbwdU5cQsG1EuhHRaLJ7RhGjotR+TESAidrX++ItoAF01IanGiL4Xjfesqw4uNZjEVeQM6JshevM+ZQdm4oXYbDuyA8RQ1c3ZdseRF9gE3mvmcLTydFjxCplPDOEtXj3cKhIsrB5+pHfjYKOVCZTCLTyxSo0SxJVSm5rJp6m0aIf8CIRUIOJRJ65AiVlxrnMMwIYxigs2SLOlhyyWTO2KYNiGK10Jy05DHY0FGIH30QTNIfTIGuPhEaWTLDfSe1uZY7/sX4WPFAc4VuCtcun4la6zVRKbp5tRMpI+KY4kPyWh4qJsFuDuVnHdMzigosG7fKqFXhJ3Qs7lee2a831xwbipEhczdxM4HHv0/gWcOSLZLdon6WfajD+IXA3vpWU3t/U"
         },
         {
             "key": "光速资源_3",
             "name": "🌼光速┃资源🌼",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:R48rt4uhXf6jb0S4fhx7zP18xVz+tvFhxraYQIzpGHks0x1L/Gt2xZTMCk9rtYq9RIj6BWnz47V25Qf2sldp0NHdfe8GOKJ1ACxDdzsLoU6JRHr6RI3QEgR+0prNbY3sdR3pQIh4uVp113pvhh8/l0vzioOTbKcj8z/VEk435fd54VxU5oa5XqAm6iKDT6JG4OX43p8NsEgtZcpABvhlyq01sAO2Sc3j1tkR6qZE2+MVoY/BRf6BEjUd7mdwxjhhHdLY7+9h8z2GOLhNpD1kE6H7iB2kifIABZVHm/hQCwZ2+9gtkg0rc3tvLCaxPqFAh517FOVlCw06UZFpQnuvY57KiUifdPDBfD6q8PwhaEm7TBCeBfntuj/Sza1Q7rmMw6Ufqe9MD4Ahg3kgDujhi7BZAuOxRP/PiALs3pqm0tqkYoOZk77CjPheg+0UaL6LXUiRZstY58K1mjxV8NwZeA0zr8GDFTbZeXkXDc94Gv6p3FFpvXGLPvVMtpntsiu+OVJj1WJB2xOwUqiWL3oL908bsofflhooIPoXya1sSIZQegE2rP1OnJ6u6XKAMgzhEeXmi92t7qCpIf8H89aKP5O5/nJr0qVEGuvOztZjTRrAaBt3WWAvyeZx+a4hPRZlrqz766NxpvP4zYqu/n8HT8cVvH5/fceWT0Uwr0QzXqZgEqm3i0nclQFzcU3pj6rawckJzTw0j/sCKo8/h89YYG8HjalRprXk8Vis+Ot4rfNrbV4nKkQomGfOkuk="
         },
         {
             "key": "mdzy",
             "name": "魔都资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:EvTLwFDU1EUSbVwzdxMDltUWuO5oqYrj4dTL7dne6XyDv5rBBA4lyFtpfTa2pdK9VNCsAQK58fICB+glGC2WBllahMgjVjf8Si7KJRhtJGO00nVM7TBUC7w89whhiNWsl6i+ZwTztuytXLI9fhYLK1sGvNJAmFXMNqGMypK19M/SqEYc0YxWfmtZjIY6m182CsZ1wKoWS0extpxX7TC+Jeq5vrrK9Aw0ufCta35r3rOomtd/UKFjOu+8bQKz+hqAozbxrxPeKOfptkOQhFRxNeUfcmn6evAgqZrn3elCjBKDGEvIh95/4D1yrev33vLuRvJ3zeU04eQx1Z4IhSoFknqNnD3iG+WmR8Fl+dk5mCH+DS3C4gH3IqTfY3QKD0vDX9vZ4+DxI5+LXas2ZpPSTK/1eT/mbSOt/re3OLMQJo21hfZyheuRsAqDvoAyBx62c4zgUmQYmwbPclZW12P7JQtLCWV7K3I7iLfcHGfHzZWe/iE0ftN9AMYzW9/P3wbL2CO9siQKjKUlU+g6h/BJtgPWtsDlpa3hsuxpfCQtib2DHAFluEn2A/GestrPdL6Ldd9L1div7oSXkQRvqNwY4FL+F7TR48Y7/UX5iDCICai2VfNFNR1C1MPTH1OX8YH/L6vMK1+y0FC5VtlJnwnuikMOT3RFviYKVwPCXIgnkdtKWnvPQjURO9+wKdMpFUs9t+e5LgQAdABTb7d0J9ay+PdDjkSV8om6"
         },
         {
             "key": "ffzy",
             "name": "非凡影视",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:CjY8mFeFpy8sOZrWo9KQKJAEHPVBovUEvlzP/SpQUgPWPXGnyJ0cTWpwVe50nPMKuZt3jzixjC8wO8rFoYV4MJbhpaIoh6wWsavaB0EpDYgOCi7wH24PSANJyE1quhjJ0VGy+xVCZaadPRVQMng51Se71l0Jl6fazFiNSJo9old78zb97zs9y6gUbnHtYlCoWxS7RU3w559xVKt9hDDLQU9VyEMME6EZc8+YAteDdoL1NVch7IC8I2TG+GdSH/2AC8/8zvKbVl1g7Sc9HzCdaQrCA+ehkw4Z3IGsL1o8Ri1Y5F723SAZpgzEtvXnwRNi0dv8mhM+1XxmZShPNuX8XdIDftnMok/MBVZ0pMN5pw4FsJB/2z9CxoVq8lkP7L168QVhHiH5gsli2lWeKaQcZibScvQJphjDpDztC2pTQkM5j0rXofst4k1A2OtD4x+OkZiuQQjfWbB2yS2G8xRfx2ayU32v7Wi+XVaQ8WxWtVo88tVO262ZNxsdtBQR4iuO6TsthAmOEph9aq1EJtfOgsMwPRoMJLFEqPHG02E185/6sYG3RY75LBgvpbo5YUlK4d1pUc5bx5V3ETpFWhIotZ9ts0+24tqQgKkOhaHJfqmuvBynJDA3J5V9QKVOQ6qnKJ+dBHwp6yOgw3hXnLw7CsO7TBUC3Bsa"
         },
         {
             "key": "Xb6v",
             "name": "新版6V视频",
             "type": 3,
-            "api": "com.repopulse.spider.JarEntry",
+            "api": "csp_JarEntry",
             "ext": "g1:V7bRc1kpOBOeA6PnDHtHtITtn+Jo/NJnIvoqpHRbUS4q2b7ZOOsVi9tqJfVc1WdnAbimMl31+Y2TPiMlbVsXVnbcuylqBdL47lyGZ85LOT5QjM2ALJkH1GjcDQTND4P5kEnemf6N+1L3UnyqBGlCdN7jaOPnhRgC3IWXOWXHPbgZR1vNRYCEWojQsB0vKG+epLSq9uYEHJIkVUsrPgsmOp9T4pFMXQpC2dGKMGQTFvc9FRiS6cK9P5sIkTfOl+lJPrDuF/H+PuF2C4Lf4vBGsT5BaxaN0m7ZHoBcc4rHOuJj2Cr3TCDpgDmizo4ekun9n3QRWHbUQreaRpzG+JlGL0yk0Li86Sugz+EOPwbr6/aWn20QAJ+ziOSqiObWjtWXiadFVK+mYWcoLcO/Ho7aFpjOcGt1cP7AgzffiUzyV5bC2DWHKgXrFsp9GMqWPSNcVDgZbJc6P3XLF/qAQV1qtk3U6U37juqKUiRqMCg49mSdaQR7GhkqT3mHraggVl2RwMeRcevztcPNsZtN0o18FsjQUCWz2lmaKveRPE1GQmFV+ZeN7aV4zTWU4ScMpLqweHkZSGux9dCvNQPg1JXXEDTJiMjEnNJSfwJ1l+EpLuW9lPU11ckXcS8sQAAiKX2kjhZTTOigAzYeZ7+qRq8f3OTLt+KoJHp7LGUlzMDWlhOi3OjiKAqCpppJZFU6zvLS8sfJyCU5O2xd8Y3yKx4BAvmq3gb1dGoo6uGnjCY5u57YsAcGPUtfLEQGtKroo0j9tTfTqQifYrusWRpjQOZ2Aok5k1yN2gFuYcPFnxgXNcwH1mqYfuZdyGhqo2mwCd2gzew2Cq9M+pRYprx1ow+RtD4v7231IVTiOwA0ACRBNUvZJPrDGL1xAcR2k0ASdT/dL9mqrsG3Pxp131lbHufMlRjxXRwoQg3EAhrIK059aysmYFe73RaNrnwzrvh9Hbrv2ZhwThJe4hmMk+4p0CL9LIrzN7Z6lO5q+m8ZqOkiwmxDH623sFlp/LP2dlDrR6llxG9ikQBBe/T1Guh4iKvi+0Q0KbEHrdpEvuO/9b6f+bJB1PtDZdBQXWxywMMZnNjzJTH4hTQ/Tb28yPGaOzC8a5qI320fTfHTHUt2VafpBCqwCvOYajMbCgMXJn3tHyBV6ZhbZnt4eXInpb0DKzXuhuzYmp8PwUzUEZMvdqoWPB+Y0t6UZczsqz8nNAunA0bUspv/YN/iB9Fx0fWAZeD65d54k3QeWb4ODmRDzUb8ITWMPA=="
         },
         {
             "key": "site_mwek7dk983bmn",
             "name": "🎥┃豪华┃资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:AZQFQEz6IYK/wKbGGZi0ONWaCfMUZlPwoF8S67xD2pZjLeOVd5xbb8tUo0OwMdh7RZPvU5/BiaL/02EVRQjkMWYyRZB9ru5Vp2RMxUV1LSxoKH7zb5u8kUAQ88J2G+FW+10QCQqt2jNvPEHe8hn4flV3s5wZzfaTRX0QPyLAboiQvUQPdh0NagFeou0vQ2TtJFum8tiYZLtiVOVlO5Uf19kcER/weH8ECocHZtAEFsRXduS326xJ1D1fjrQGyCqeJPMP39vd0bOzk/3QFQBRa3jHmCc8+aeaVQyumQtmHv86S2ZVoMBKRYuwRiAPM/7r66TJQlpw8REI9BJMuOET5XaZW3G+ovyACT5mKwLLAAOjE/1keHM2cgDu6NnlxjCqmqKMR67JPrxBmnR9vGEF2WtceBxbDfasHRIISXvgxwXNkj9RzgGAu2X7nBqALXpJ3VbUim50Iq6hf9f2+fOGEJQeqdzQvP8HIZyfXrIchonitGCrgsvJqf3fYOWwnXSf71EpzzdUm2hqIRVFO/guoV39L3LC1zwFEuEAd1tSevbhHykXDemtwUKy9qWl+lYxBqdw4p+PVuNZHKv90hHrIyXHY/8axwky9z237w1IjAoXWEtFAvbrCvSFr30123tLvV3iYZDbiAkW2V7fNnlLiw6sR3TCfVKfQa5yDhHQSyz8v5sYwBtB9844bfLnA2ot+q4CbkAHM1ervkfnkLI="
         },
         {
             "key": "360采集",
             "name": "360｜采集",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:GYVH46fC5SUoFSoePh6j+j6K+iKtElldAvpA5tqT9Nbr1r3CRgaNwwNV8pS0jEpQtW3YTGY6PjAt7Y0WnJXeTe40kWX4dOy/2ZdV25K06bpduJ1G0gShzv4+aFVYwemQ7EiTprhBDUtOgWzZt+YZdU1VQxM4o1uVvBbvYXkiGiE03OWba7vPHfL2/35vd0g2GGsc0HOypIhqCT+frKcwMzwvmXxII8rEN3cn/HclhAF6SDdMJIdao4nyRZJv8qpXSlmBF+ry3B5nJCRzFdgZ0Dfin0P1SWCWhk+Oq9QFlGKL0ycY2Wf6EiMOGS+xD3uIV3wO0qPUbq7K/9Y55PrqlPvyOdcnjddNCruUd9e9MhdWk3vw8YH2iEJS9l3eMRej1U6MGg4Dazzj+oV4/KltYjGiW/7dfd9w+KKwtsiLCkmLkVPXoSR31CeED3RU3wEJwIaZGUEegMCAOGGLAeMCEc7iAjpdg/vsElSDsE4kWV/AzpExc3o3FEmW+juVRT5iqETKxDI74LVcNyHd4NT9VWeYxDa+w9Lxx1tBttUR1uxdEJ6WnxqnrFMSScrmmmQ77pmlg2OrUm/334k1l2uS/Pv7qM5/Ohvn0DF6BS0TzmywuesfuxuW8GHrsMG/8FTmRX6s7L7WQ1l5b37N5j7+t2p1zlShuPnEE+xQMNYfX+jx"
         },
         {
             "key": "无尽资源",
             "name": "➡️无尽秒播",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:yweVY/Rst8k19zuNEmMctrOBvRgMHrFgsrSd+9EdLppse7vIZ5eaxCGkpzN4n1+kVu2K6U3S5wPkp1PJwzSOzaH+cimpsglrIY/4g21GldYe6rFwGh4CQmzlGWFR1ghdRV/rpSpYvqIXUxg9vwS/DU7USqYUhvVg8xZ27VazN+lFtiSewxtIDhGTvM2o4Uco2CFS+X5n/9QxpP4xiRRpAklpkRsSdFlyutZYAxpwNfdEZ2E3nH4ySKTbSL6sIhthtULjcnXxRx3OYrtdbHO/QvcxgXvnZ2iiLIKX1A+chhJiBHzYUpOrmR6LRZo7n2/YvaWRWgXyxSOBUlyciw24mippQbxQ4D0otKTlghkIscO9GOx8vmW0iyWPtQnjJb0feGTRZADuh/BVyoovVcPSS5LdtMkrhInHhusEMm9rNp+S0QlWqpV9SjbDcO/ZUHgeKe+/0zSBzAL+UgINjbqGlJh8AwpCw+USSFJPG0G62etA5tFYb1NliDTHXo25PC8B5ltRfK5Sp2uxtWIo0C739DynPLm4kgYDHGWNAG91nKu/2ZPjK35I8GJkO+Y/xkho07EcEi1ipLNvKs9xJPfnLv68bm+JFsnsJooEmja3q53i+HQwHarWJS8WPGOppUH8WBM41KqzIMvSJluNEF7S5LF1IxMvDXVpAiSI+xAnS+gkH/fTdY1cjkjBMN6VGq9Y8JziFt6t70ud/YacFzbTqS5RDfM+TDOSGf7VBMU1"
         },
         {
             "key": "光影",
             "name": "🌞光影┃不卡",
             "type": 3,
-            "api": "com.repopulse.spider.JarEntry",
+            "api": "csp_JarEntry",
             "ext": "g1:wvxYe2YMfq7Jfj0ocZNNz39AQYMoZYQ5y2e1Q9NUPrk1oAfEe91KjKlzd0NBJonC4IbZNC/DD5xLJXE2DW1LvbmjYUGrJBHAKyu6gQFrBhHavL+p7oeZDWgMF7+eoHXVX9vUnNWvwjbG4epG1JxFYDjnbGKQXSQnYW5fjzHiuRYa/VRE1ZaY1iZdsAjryRBhoRpo20ib+42Q5a/qcejCyHfDZ1uC4YTsk24biEuUDukiHv0LT+kytyfS4IAaeRgozAgt+rItEX/XM0yrvPp7oGSSxDQ1166kZPRIflh4wpimlIvYsNtPwlAQDHsSEZ3KwHf/xTniNVKnUkuN8BoTgQAb8mJVeEkkTEbVdkNysL4kc5f15F4CvhNeompPToNqVqhQz5wKqQQ73DTlc5tQ7wX932+fUD5+6Qqhr0onX5VgUanSVPspD+7Fe+BavVmQcKpasKvzJIpcL/Ax8o8DvhN8uD9Uf9kmWeYb28xTW+qYqlRrUVmkOjzEZpR1o9Ay+El621+fvaE03wQ9Q7MCiplHEiYyen4dtQYzOCMmvKcTbjG8EIlq/ezYxemQsNzgzlFl0Nm/Hl0NqaQ9AqVVCVNitJzCFM9tMUZ7AeSv9eeLB82a59W6Xu6ZsU5mB/c8Ojnvc1gIeh++Xv1bLjBnXD9mdF7X7RI0qLeMzFwVlTH4EesjyDOi0iY="
         },
         {
             "key": "csp_xml_光速",
             "name": "❤光速资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:4lqNaWnXY55Tz3qqEgD83qVefGCc5jORWaHujOem1X6Xi9N68LykAwF1VJ/zJDX8a8xEUpgjlas30aODY20N8twn8wHRkNhqaPjcfOEVywxdyh2VxmYWWcxezhmUVh6p2GgDYtudTvp12uT1CuCIweXn7oJ8T6KldSrfGM8KgEzLfAlwiwM1eZ09/AfIJfYTKTUzKNM7mkluxFcXkHcJM1XnnWB5Wz7TrqKmuPtMELWTRjgXPMe1Q9EUK2N4BRbwdPEog6+sVg9T3T9lt/EGUK2hwmLIB9q8dVsAVjJxbM1z8IPS2Jw1d/JbbVk4ozOGHe+ciciCIyuCJ708W8eumFTqwoPEmqRTuDKdLtAuSkJ8PPKTmDmI74dBSqZEzBgJVmtshSRmNpuBF1HUCZeLH35hJh/TZCkrxtHfEoVkG/Vmy+XH4opm27WRkfGgig7gBK02dVduV3x0S5Lu8ID11KqEbqoia6Ot/Y0wBIs2YluK8Vk2TyHxLc2mvosMRMptIhUFZFI0wgpvYrmPnhVuQds8BclupAEqw9wwX7WGRZsS9OjYUEHqMap0DCHLDMJqvJtUsBFDS+t75OKdBgAQCXyiwYWey4M6zGoSXOBmfDWxHvFYYWCP7q5Ns9kwWJmhbKy6HdkYvDbqSzZe/yt1Q1ZVNWnb6FRrKqy0Buu3MEp6Wi8FpurE/OSDckhQUIbIoln+nlUBiSzZk0mASSkPszVfFVq6pIB+O9Nwdn5+p00FYg9mGCfSoMPbIQvDDCKTe08w54331W+7LCECo58l2yS9MSgXRa9ZJuQp/Cn3P3fO3xVSnBJKH/AVgOK9ESHrPIEuECUdhNbKsiwCDwSBR271Cpc="
         },
         {
             "key": "艾旦",
             "name": "艾旦 | 采集",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:UiV+a+Mqlp9yg2itUudaBAIAu61APGvV33971ICbplHR0llIhHDn51TvzNv8cec2DHG4PpGdptToN4gRT2kqTmfSEeI8UM3KuFFDoW+0oJiJXZHPwtRtSGuhBZwQtyXRYfix+LrzGiiDNIusfS4zpY6PjshlfHQuRq6srVhwaiqGGsMBaWRXYAn0DIpjtkD1a8y8AQ8KlHm7vdYQF0WElS7P0/LS7q3nYIwhO1g14O4G6ZjMSFmU8w1/o3KyEcNbY4giPdwnZ/Ti3rkcgiQn7fu43PNfucXQkUS3jwFdTSAntTfvViY4DCrDQnq9TWnq546QIwkGvEMRcQVSzby4hJMrAe+Olr611EArESuS6bjIogmJYV2Bc3rm8DiwsDQeceBi8jzbqfnn4tpwcTONamQur2NpPJU9Ks/vaJIDSHRQzkWD08F8pclEiniT8R5pXrNWf0Qe1o29m64KneLCCuZwiZYhIcB/MXAsbHIphkgCc6Gb/fe46qsFPdZMVG/js9CNKKZnFbO60Jk1HvCIG0LaGOffP7ti6GjvKsmZdPwoLFp+rI1HSetHpvMiOxvCypgfTh35hV4EJgghz7yllCMHy6fvXhu5+x0J+Oh+X4Iv0WyUOlEdpdSzEJhX1z9M8y7lrGPojqJ1aPY9m+tKC8nbC8ZJJKxmDVmo6zf7+0nSJMMiSw3b115OEHpCgMyqLZ1z9wH3A4rACTk/S9T946hV"
         },
         {
             "key": "金鹰",
             "name": "金鹰 | 采集",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:qo6UTKyB1S23fRqeMeYbWqe8eMTqY5zwRevGMfT/5S8slDspkpyVisXj+ks+NQJKR1GlxdbtDZS9WttQz/68BG/YPxR9rX/EB1UrzAtlnXkMH4AezYpInaysHofOUQ7KqpXM6wfWgilOfe3FfhBzk5CCcIkLtsT5msy6ypMCDcgjfoHGBeIiKxgK13efx0DB5+ZrlWzhFCzPKxTJcjZ7XYYhUtZqK1vHBgWaz+i7d9lBj8txQTA7Pdzle/0matat4fmAyxTWoLDv+y1Keps3+3UVB+dqlwQ8f0Ja5PCC8sDmCSlvFhb2rBK3zBoJFH0MWhSnvqrwu0EjgWIpH3aE/lkCkbwB4CZXD90P9AuPC5nBeimnNQ1HE/BHCf0HgiNNoiUx4h4Pu7VRAeoRju5O+JdaawdWhDrU8b66geVvQmhZKa+wYl7al1uW1BeCAOqohdJ+8hzV4K3o00FDqadLV3ity1+pkRL9z2KHLOI1gornVLP4vsr6mL+U0g8+yeoQYm4zwtkeum+64xJ5TN9WU9JBe6YLDioIfrx6yJbDZ9Cm2n39xWI6WifeMQ0pI1oLS/yGE+rMbZ6Ix8MUDttR+Jo5hZIigQxmYiIUKdnJcbj5MnC6ZMk1ISX5/YQzdLamRzCscexpRwPmh2SSqEWYIRgdjX1XuYThn+mRIMRKE9j2czakXU+lMRW6"
         },
         {
             "key": "光影_2",
             "name": "光影┃不卡",
             "type": 3,
-            "api": "com.repopulse.spider.JarEntry",
+            "api": "csp_JarEntry",
             "ext": "g1:OlLX+pJ5wNlIMmLObFTnrECd/uBEPIwODcIRl+QPushhqIC3SxURb1LQkECpzFx6beq/IDQprkECqTy4G1lqCEoIYvu3GffStpjLJTdsu3l8VlhVosfLqlPyWpY1rQtbW5aPc3FuhhYF2SsMf17SpdUxOZr2Abp6/WBg4ySmDaA6d7mStTtq7SWOV15M5UyD2jj/Y3Etpdr629u7FOj83l0yboBhUWVVDy9BM7Go4LFqvTzkHitwExV3IQ6pFT3eyBIh/OH/e3zY0s90hxMU8/0XYS9o9LgFLxnb0JbJm1xdNvH9detWHCeI3RpGCipfsl3SPrdiWAg5teqg64a51tpqtIB/wkYoqPNZrObT6b1kwwrFxIZGmxjTHscR5McTNBEO4/l0FUzQFztEa34V8Fifzy9IRv1o9PpbnP3NT774bZRQHKiydnj+DWZKFDQcpz3ADL226IVKiUiTZEG4I3PDeYLf7Br43W/ec+QJgqN4WRNWblvhy/8OylLYlWhGnB3a091Xa4A1N3t2FcW2G7hX2s7+hDyunz1QyMC+AK6GLynigcxFad0BFOjRNvSeBQoWcLKOAbKINoqJVMOMbRNGQQBkqEEhB4f4cdLgsZO5FAQ+DlwT1Ap1WsUYGF9n+wPa1fwubk8OnEjKG0EQ/3j3UCZNybz1H1m7FRIA7AsJZMeZTS8hHfaz/oyw5bbf86p7LUj6OzWE"
         },
         {
             "key": "zy360",
             "name": "360资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:rE0cZqUHRVSOPJWs4WdsMIbBaQKOZ4+tbDLF+NTYxrItXPuN6FxrrN9IypZFGGrr/3CwU8J9cd3w4+Iz5XdTrX2GrqjlDMnwT0SV750FN2OYMZBFTae7YUfg23m8LMqsfFM0/5rQLctTDWBOu3IbkTQxXO+yR9MkjK+O4pOvPLCDYZ6oABEspbZ25svf1KiFbhahf3J2FwBHKgi3iQScEMxJ1gjUvWR/s64mQ0BQvgEikMmgaGASM/aBw6ZA+45lA/lBJqzItglPnSztnNfYSN45TgGlafKfk5ls3kR0Z5moOuxb6TqjYEUTWY3AHVlb6RzFplITJRmYIqhnBkumig2sNxrYUiaElQkkamcWkKGLvDeJNYW95zjhRNLhlyv3WBjWC+M+a7SRsu6PYUw8QD3c2CP4AKZRYDjIYhjSSzF39YnVf0tFohO9rYO0wrrF8o6MnN0hF8VY2La6yEfoJAdUEj4g1tGNyexC7H6LsGVBLS5IBCwlb+UmZL//XDws6N/1FkOuRdT3UrkaQR1VnjUnKWOyklIm7qPic4WJVLedPohqL4IveKGVH4dt6MEVjKi2jbevxGz3koROh/EKzNvamTJPmR7VlD3I2ofFI/uWMk+pakuR/8Pup/mhRxAlbZF03I8eduWVwwAZRzwYrV+eVVRmpSPCor21WBaQT5dIuSbI9w=="
         },
         {
             "key": "zuid",
             "name": "最大资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:MOrvXvec6neGlWCBAx+QXs0+P5OI6fH31QZelBHtahoKoT7p8YWrxcxB0S20nUqfhqs8hGDVGDUDMZepos7IChpNlVf4tYPr5mgxLmY52/l9Fmtxloi+g8I/T1RF+wxP39snh802E1vE7lQPMz52SIGe/EgMNrBmXmzwajUbvk1sCkr/qSoFisXzV0jIjzU2Der4cUCE3Z4UdJmLML24Fu+Lzcl8CfioyZZsy7BhcBwQ7LFtSxkhsoXQZ5UiL2rEiUOSEx8tmrnrSY/Ygj9/oXpAj+uycn75cpNnsH7+x3Uc045oRO+ckjHWHDH9A68U6vEmusyFYxHJ8QsEDsHNnYqtAGx1Y7BqxUrvkriSa7dctES96I+NuuUfGYkeg2XgkzZH1Yw1O/pvsqB425cmfkMufJj6i1nLMfEABOjo3iK2u9QCCo5IZyZwCCTp6W8ikDMgEQ8bfakcknlaTZbuIY3oaWIk44g7kn+SoEoFRamVYdxYMt8BsGOIzh/CV5zMF7uORFJ4/oprGqsnjHJochaO2LBHJKwg4LoSCp+GT2Ff325APRJtpBP9/PqVL05jwECFz/cT1lDMS926NTW9KRlqxWyuc9v1d416RD6cZ9rcrwyzGDWuKSM2X9i6d1TXYkoJ2hq4gwfY6Zk0GqPha9GCP7ScL108He5qbTQAVpfR5p86a49HpiNHI5bJG1thV08rn94bCkmnPttVk5rQx10P8iq5OYdr"
         },
         {
             "key": "百度",
             "name": "🏅分享百度",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:X7s/S9ph7EBsJHTORA5ESJAd9MBePWqUH3+oUZiK9ZDP/WwK6ztatm26Hibx/Ma9Vay8wyH/cVzmWEu2gtcOeXwQBAJVXWkv43tuFejYCCZ3Oco2RC9wJriGdvJgRpz+k+0TJKeTBswja0IbKpPf4wUvtqh5ZSYWv3RBYC9wR7DIvFGTJPc3O7FFuwDfuHiyfWQdPoBH1GLtST4J6ItAgOfdqBX+Q3kuuiQc3SsocoGCoD2ScqCh3vR2FBFJGtRPkA21dcQoPHwJxDeHSWdmibisXj+db0fV3mRl6JF2k2sa8qcUqgdi21wmAa5ILRTWXCfAZ1qZq5XIVNwgS0poPHG3JxfLxLsXXnIJ+U0xc85RJVjK6O3B3sp3t0O1KKEMIyl5Be/9ZHjSap+ZYIYAfDWcU9RLGruEZ/cjmmahOrT5+RYlvwLYzO6V/3el9FpDIbhPDgkbR6Ccqy0TKB13NCqagS9ouPbOlvgdgHh4rmPza1EhHdKGcH6mTApLGk7LmUBqChXnmczQARbgWwstw+wnLmhvNMfie2W/j+2H0BHV5+U0TIK/3WFjAedLVIv/Nez8YsRuDMCBpaZwPQ8LAgkAOs+LuQx+SdV4NqBtaxtn7CHgUxuEBpjzFtu78Riwgag6jTMsv/KaIyJ0htW9fCUp3zML4FMGKAnwkCW9UjW84MtzE6jZxiEahPYGn+q5LJe2Zxmjp80LMlLBgXAWJEVK"
         },
         {
             "key": "site_mwek92qu36q2c",
             "name": "❤百度",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:NZGjG3ZcCo6MW7HudjXRwOkgt5VTiJN3T3i2pa5BfYGovPKgBqXEfZl+QT4lGdPRsXt62qDUgYchZc5z/M5ty+j2GQgqOyUUMu6pvvPsbpMG2tvQaFXz6bV2dgkivjo1sP6ut1Fek8dmbU6AVBClKN1JCJyGUHu/4qQjERL9LHdRtjPzvDN0HQJgKSLZdlTOI6xvRqNn4ksQaEQAM0SUNR17bVPls22vUn++tj7hTeJQta35YWI9L+HzEemdOmj6gDvWhYPgVhILafaxMR44E++HAQJPTcc7/zeJEOX6Oj39tTCH5rUrtqYaFJofGJQ7w6jcruYuyfg2j+VkAcpVE2/WiCCTQGH/EZaX77CPS6MzSlPbS7G2r7mM0BweGPvXeeQratsnRrgLhhGmWuWYtbGyHqTs0ulqi6xKq5HMvJjfZIp599LKFNpMXynmqt3zo66mHx2Ph8wthuClwW5ddCJ9pqJfaYeaaTeRA9dOBEhk7fLokcWxleAzCeMpxU9bk1TVbBKFooejVIzae50dwgjYxSWEk8wPwWiXgA3Il0svWDaSJKmzp84Skd01jM05VWVMr08bn3RfBBZnyMNjbgz6/+wLUHKdUFfL4j+K+4bf0JL8dw8mffJ2Brb6LwQmMUwSv6hdtFDAgh1m3oAZniXsnHyawy0uHwJd6q73iluAx9zzZnOvJ860WxK4j4iD/HBdAG+zR4K+4t3/8kxRWa5U+IBR5hQkxtzCfQuLZmEzG3czkws="
         },
         {
             "key": "金鹰资源",
             "name": "🌼金鹰┃资源🌼",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:cYEJICpJ5hgO8nAhbD1SUFCNoTzwxcbv0gow+1SUfW3tKpi5T34J88LpLtFnb7DaoPSHQjjhCrGVsNxYPmHFbQUpHmaAKRO37nLzYMXyI5h1THhRToxsv62n5syD1EHjoSUw34j48tSdYMZD1Rrr0GsfMtLQ3e4QHE02YZYG+SoYBrTwCEk5v4EX1mj2CFoEeqwY9xWfVBYaOQmnmvw0WglnzsLOEh4DtkBkihJzyy4XnUqvthHWT7tKB+0CeFgR9vkegANRI96g3uGImpAvgNOUQvRZbT9DnZRe4ES1/AUy8QodO/fLBHID/9EKdYt9IraXlc65euXgzgx983i04uI4un74rGH5r1rqjxebamnGke6xfaXWAL6XZVRDu/gzUMTbsey3xFcYMR6wbiS4fp00gfSOLmg74tnQkE+raeyUHqEsT/o5GkbYII4hsKMphgGq/5QkVADk9MTYulVjyIrHKJ+R9Xao/x5amS+7BXE3VDXzWjt6OeE1Lgx+2+aJ+yKTo07cG7s2h0szHmje3xE1liirKRy3UHZAEKvJy9BlETB6Wo0ivjBKFwzKFhL38tveCyv+fOyh63cL+S3nGDmQ7zBc3mxkiDlNF0vU5kZB25NDaV6INss0UQ6o39Mk2MrHCMpNxy08g8xXb0Q+cMkAkcfrx2YH5gKtlwmV1ZTr0Ex+fYlg9Qund3jPrlEktaste8QCzIS35o4uAAC6htzZsTvXADOeM/knexDRdSZPPVZLOuE0L1j778H9Ffx4AhP7kiTg+LWOD47HUfgJIo0LbBQv/9igspBNHBM/E932yrdXBXEXRWRKtUIItgfs8h7NsQM="
         },
         {
             "key": "百度_2",
             "name": "百度",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:A83eSXRrx9xFHpF/yV6LsUV916IaRPY9Cql0k4Cn8/0Mj2wQV88xASq2Mf7BWoRgAn3q57eOZczCLqoEsdNrgvSUx8VyWQK2kINXusMgWWpqMPPzzc7kAbgxm/kidh6h0LbvzPtoQz7s3inM/mNOVuGL5JX6mv7h7AuDARtNH8xajuT1QuNnPHkCvxxYRjvUPD1kvbq8uO5ErTnsL6AHEkhSdKIDv/sSrjgQpO221JS07Hr4cCpENMp4VYhUeNpq7oHKZGCiNvJgEgbBG2Jm+ofv64zc0+dFeTDNB6P1N0OKhNfv3kPlnns5K8TEQmEIfYi7zfmdbaZwufc6qzoIgTndeX46HvVWpkY9apI1NhiDUT4Ph8FFa7svWh9g4AO9hIeFfkOwOFjipLIr/q7ax+5dfHo/zDgzEZ+SQ0KPr69H7AgHVOhf6Nb8uG7DTy75AnA5Il/Mt4m8ZvcCxh9chlBjH24uH+QhuviIZh2ocBw2fTPq/HiEIq21HmWTibOlPxml5x8JeHiur8JUnMfDddK+5n8+bx108nCRNZF7qFxPQS+eoBxnKv4TCTjN/ms/pcwEEjiupbBKGMo8LAypB38qXm3iyZgLZx3XWIrcDNOPWdl413RADXqvUi1L9LZ6ZEh1bijZuTdnzm1JEyn0TKrxtf7uvTfYSkldXdiUpwraBdLIZZ/1tKlsqQ7lMlXmR35vJf0tW6Dx1OGf+jKL1z32OyDWSH7zXpvZ8FYbm0B7+T3CKA/D1W4S2awvsMwpjDWzZ14="
         },
         {
             "key": "最大资源",
             "name": "➡️最大资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:WM8ZTNMV0OoV2yxBc9HfPc66d5l3BFc7RdPV1U5nrqQDiE/mP4+EXh1jjoDUdnRAwM2reSzEcyiNv75nOwsXDPAQOPJRuqPQAiiL16xmR44Bl3BySm8bqz32c/ttXZjy5kXP8WHozh2xnOTjBL09nkz4WOEcmc1COCylZhlNiLXRr6FkNj1z3NRvly54aL1KGEMf+fdgvfgkmycniC2YBpMLNvnT0VyqnWTZhqXCa4Xh1PVHDgnyGO55rE2aOoOw8Jiic4eR5R6AVjbIMJ5miABivNcztnyJIUSYiS7eIV7wkLsy6iTj13s2SaOpRnk7FXuKSHz/8XXqfdtG/yE5t9sZ1a1zJWnmLwSw6dKdHyGmGIIzhMnqBynGIFylac9xR1lm1DINobn1VGoMgHynAuzMmH3WGSYkNqVaNh9FvPifiVyeM/rCSbPX1P3r57Rd1kRM2CxWVJBe5Za6luEqFZCeX/M35qj174U/QTUeeSh0o0VYK/DVqrU1S+LtlMRRmbN9C5MK1o5FLDvKtVdtzbfILmEI6wFXdN7ql2mG/XyFc4vZxfKJpYlZJB0ingY2PBbGZTGSQ3WLzWpXKIvhCXR+Ls9jEKbevLddWKrnm6zySGtGh07dp4UMXb3FoIMy8wZYtuiSm8UZ6X0gkTJiPnm6KPQ4JpfFBKJWvuPpSiKJpGCy"
         },
         {
             "key": "iQIYI采集网",
             "name": "iQIYI｜采集",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:fjq/O46Htm4LyLtHOxPTr2UcKgw/VhNQhGFoW7BkwbewWzCevrYJVPg74uaON4yDF/HsNMG74Vn7dlZ/8j6AMKkKiApqYm19YLeclfkGkPVCdRHJcKrKq5WDPOxjG9UpzV9KC6JWLHQWFIr1bVu8ceB6RiY+tSdduTFXcILnJkJGPVyUmm6BmtfiGxQg7K3RnTqFpMQmdXX5rI/+3bRLM+c2FKSDHS+ZNeqIRdTVXsItCsw8sjZFmgQ9EzX6jmpyjznssEA9MLC5ts1AvlW0/zTarjsX/No2km83SebyNA0vZXMPgRMh3qlRL6V8b7fz98zGRXQoG/ULf39yQ3Qqs19Hesb9odc5kF5tmaFBgVy9A0Ou8ot6g3Mf9ALNtg/LmfyaKxU0HPmIWUxOw8j6esCmjNSJNJnLJ42a/p3fhVu3EbJqtVy1ySwjfGoIPSPXL+YZssaXJJiAPD2F3vidRGLFhELAq4NE5Taej/bb73lQO1wz0PUAJlyjQlU1fJZvL7CvpPa9PPVrTS7rIoONbWljnytAZ7l8wTaTt2NZq/mf86Fvvn4ENw6OPvOx96cyUW5RM4GPgeNkr9SYGXG7VY1/AIEtnyq7Qnp/YlnazfmDjhfY1U5fjVa6iTYMVj0fkBc42T4WqgY4xiAVMaPZ7QyUCjbPDh3pn2zOl7TL9JvVmZzBiz2MNt0RMdCUvR7CYYfi67tqhHRdnZd06vINJAG5ai+rBxitJb6QGDxPSjeJSOpiUgHOd0LThbNFovernlOftw=="
         },
         {
             "key": "yinghua",
             "name": "樱花资源",
             "type": 3,
-            "api": "com.repopulse.spider.CmsEntry",
+            "api": "csp_CmsEntry",
             "ext": "g1:b4etqiXqPenID/9OAQwfW8Zplums8bhM3xd+Acmkmcp1WV1TV+7E5bLR2sJr6/G58fY3mlzbJgY29kybr/bjFaA2dS9xoLPIZJ6WitbwTMah0r7HYz8F/7Rx7W6fw6+O+WQzd+ckLrgXnIL6UITi3yCGn/QJzEzFX9p/29t1PSYUxLGsDfEN8ZdWYiVNgYnKzRkMNku4zdoC99nfF8b7/yjQ/9AhOz39WrAotBPUOwam2MXgE2fQryiCl1KgcLCijC1na5Y6O1pziIkDu5WoRFJFSu2HHb1OPHnjsqbTsOUsINHFksEmnP9nJoeCMocTo4adCMm1RVETTW0QKINdCsVYspWO94KrtWFw/h2yl/FHyoDE6h0i1bNiMirvKW8a3TyQ5Ep9PZRhVFGbzN3XVk/HvlBvzu/6YHuAppvdIHGJX/038iLJoto+pBLFc38hPztrUFRJfaKrm14HvaxC0Eu8eAvrSYO0xoZzp0J0Wx4/1TIT4E6AIyR2r6jbWT+SaK4NkSaaBET0BdcTRX7K2GQ8Iu6A2k20FmutBISX9FcCLnU1RhFKK0yBNNncZjTjaaDcVNrIjsZK/8DJ2iCU3Ueg+hu+4wl57AcItlXVGJFTNOjcjkU6m2Alrrrkx4YRnv33YYRloqttrgHu44/rihvB22xFWz11fcEqJdz52GlDqwk4N2ttvS1fDVuXm6Y0o8CTPGifNJFgU4x795WLspO2sx5Xds6Ln7Ho9zGtVqv8"
         },
         {
             "key": "ikanbot",
             "name": "爱看机器人",
             "type": 3,
-            "api": "com.repopulse.spider.JarEntry",
+            "api": "csp_JarEntry",
             "ext": "g1:ZJwOmIzCS0fWuSV4i4eBRFai8qxJjIIUMaTNSbZNh/nP5F3Jc5wvPcXAGGcX6k+IG1ZyjEV0pE+QKZrlRRW1mYQwcftLtuAQ0mE4bdb49L7t5ORiIXsRWUvQJxwS3y2u3W5tYPescrYEzbFzjAdtef1SUkrw3gGg9PdBIH5NTsgo3Ecg96DBJ7BuYKJoEdFFJWH2PtG0A9N8R3uEeCyn5riaQkSiY0zZb/KbVviAFNqNTXukJrvEDPJRluOJ3jcHRYnUQWGeZQXTa9e6Cx7ly4GDGV95Oe78jxXLHphwdTIEv+oUes/sXDSAohaiwCSyuoaj5hePBTmrapUP2cgidC9xp9ekqDbk2nPdBe9XY+ZDojWLOxM808KYfwVNphcT4K5KJHRJJmlCQSrvYE4B6DNE7a2//AreG1XTlTzTASzIz2lsqbJ5utG0TM9Q/jTqevfp5DsAH2RkkFmNtLihxgLlvdHuBPfUtqpmRuT4s4fBo6XIz7pYkRt0njl6F8Kw/BmBCpXcdxxerLuu40NqBiVWLEmvgJV31ZmWAqKf1eNrJgbZUxaS0MXJKrpRKZI9US+5jRP5ijYcQfEddK2QlHl+jK98V5UL7szRSzLrkZOTtdeWpXlmTDbPg7D7lrXMP8/mS8Z7+pqEvXoneT8="
         }
     ],
