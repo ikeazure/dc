@@ -217,8 +217,11 @@
     "lives": [
         {
             "name": "AhaLive优选",
+            "type": 0,
             "url": "https://ghfast.top/https://raw.githubusercontent.com/ikeazure/dc/main/AhaLive.m3u",
-            "epg": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml"
+            "playerType": 2,
+            "epg": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml",
+            "timeout": 10
         }
     ],
     "rules": [
